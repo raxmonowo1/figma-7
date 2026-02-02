@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+}
+.header {
+  background-color: #070707;
+
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5rem;
+    .links {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      a {
+        font-weight: 400;
+        font-size: 18px;
+        color: #ffffff;
+        text-decoration: none;
+      }
+    }
+    button {
+      padding: 20px 24px;
+      background-color: #ffffff;
+      font-weight: 700;
+      font-size: 16px;
+      text-align: center;
+      color: #070707;
+      border-radius: 12px;
+      border: none;
+    }
+  }
+
+  header {
+    .cards {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5rem;
+      margin-top: 100px;
+      .btxt {
+        h1 {
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 90px;
+          color: #ffffff;
+          span {
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 90px;
+            color: #f15a29;
+          }
+        }
+      }
+
+      .text {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+        gap: 40px;
+        p {
+          font-weight: 400;
+          font-size: 22px;
+        }
+        .btn {
+          padding: 20px 24px;
+          background-color: #f15a29;
+          font-weight: 700;
+          font-size: 16px;
+          text-align: center;
+          color: #ffffff;
+          border-radius: 12px;
+          border: none;
+        }
+      }
+    }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 50px 0;
+    .lnk {
+      margin-top: -50px;
+      input {
+        width: 1205px;
+        height: 67px;
+        padding: 0 50px;
+        border: none;
+        border-radius: 10px;
+        &::placeholder {
+          font-weight: 400;
+          font-size: 20px;
+          color: #070707;
+        }
+      }
+      button {
+        padding: 15px 67px;
+        font-weight: 700;
+        font-size: 20px;
+        color: #ffffff;
+        background-color: #f15a29;
+        border: none;
+        border-radius: 10px;
+        margin-left: -240px;
+        margin-top: 10px;
+      }
+    }
+  }
+}
+
+.first_section {
+  .links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5rem;
+    margin-top: 100px;
+  }
+}
